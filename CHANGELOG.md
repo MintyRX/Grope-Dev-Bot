@@ -10,6 +10,9 @@ What's new with the illegal.photos Discord bot, newest first.
 
 ### New
 
+- **Roles from your page:** linking Discord gives you Member, Premium gets Premium, site admins get Staff, all within a minute. Boosting the server gives your page the Booster badge.
+- **/page and /stats:** show anyone's page as a card, or your own last 7 days of views and clicks.
+- **/admin:** site admins can look people up, make invites, give or take badges and reset pages from Discord. Every use is logged in #mod-log.
 - **New look for bot messages:** every embed now has the illegal.photos logo tile at the top and an animated banner at the bottom. Welcome messages keep your avatar at the top.
 - **Preview your Discord status:** the bot keeps your live status for the editor as soon as Discord is linked, so you see it before you save. Your page only shows it once you turn it on.
 - **#welcome:** the bot welcomes each person by name in #welcome when they verify, instead of one welcome message in #general.
