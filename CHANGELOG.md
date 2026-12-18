@@ -10,6 +10,8 @@ What's new with the illegal.photos Discord bot, newest first.
 
 ### New
 
+- **Feeds:** new changelog entries for the site and the bot post to #changelog, and new GitHub issues show up in #bugs tagged From GitHub. Staff see signups and waitlist joins in #site-feed.
+- **Bot status:** the bot's status now rotates through pages made, total views, the latest change and illegal.photos.
 - **Tickets:** Open ticket makes a private #ticket-yourname channel with staff, one per person. Close saves a transcript to #ticket-logs and removes the channel.
 - **Moderation:** /warn, /timeout, /kick, /ban, /unban, /case and /cases for Staff and Moderators. Every action is a numbered case in #mod-log, including bans, kicks and timeouts done from Discord's own menus.
 - **Roles from your page:** linking Discord gives you Member, Premium gets Premium, site admins get Staff, all within a minute. Boosting the server gives your page the Booster badge.
