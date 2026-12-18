@@ -10,6 +10,7 @@ What's new with the illegal.photos Discord bot, newest first.
 
 ### New
 
+- **New look for bot messages:** every embed now has the illegal.photos logo tile at the top and an animated banner at the bottom. Welcome messages keep your avatar at the top.
 - **Preview your Discord status:** the bot keeps your live status for the editor as soon as Discord is linked, so you see it before you save. Your page only shows it once you turn it on.
 - **#welcome:** the bot welcomes each person by name in #welcome when they verify, instead of one welcome message in #general.
 - **Help and bug forums:** #help and #bugs are forums now, so every question, bug or idea gets its own post with tags (Question, Solved, Bug, Feature request).
