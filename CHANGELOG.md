@@ -10,6 +10,8 @@ What's new with the illegal.photos Discord bot, newest first.
 
 ### New
 
+- **Tickets:** Open ticket makes a private #ticket-yourname channel with staff, one per person. Close saves a transcript to #ticket-logs and removes the channel.
+- **Moderation:** /warn, /timeout, /kick, /ban, /unban, /case and /cases for Staff and Moderators. Every action is a numbered case in #mod-log, including bans, kicks and timeouts done from Discord's own menus.
 - **Roles from your page:** linking Discord gives you Member, Premium gets Premium, site admins get Staff, all within a minute. Boosting the server gives your page the Booster badge.
 - **/page and /stats:** show anyone's page as a card, or your own last 7 days of views and clicks.
 - **/admin:** site admins can look people up, make invites, give or take badges and reset pages from Discord. Every use is logged in #mod-log.
