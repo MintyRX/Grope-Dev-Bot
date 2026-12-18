@@ -10,6 +10,7 @@ What's new with the illegal.photos Discord bot, newest first.
 
 ### New
 
+- **Invites by DM:** /waitlist joins the Discord waitlist and shows your place in line. Site admins send invite codes by DM with /invite, to one person or the next few in line.
 - **Feeds:** new changelog entries for the site and the bot post to #changelog, and new GitHub issues show up in #bugs tagged From GitHub. Staff see signups and waitlist joins in #site-feed.
 - **Bot status:** the bot's status now rotates through pages made, total views, the latest change and illegal.photos.
 - **Tickets:** Open ticket makes a private #ticket-yourname channel with staff, one per person. Close saves a transcript to #ticket-logs and removes the channel.
