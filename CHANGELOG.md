@@ -4,8 +4,13 @@ What's new with the illegal.photos Discord bot, newest first.
 
 ## 2026-12-18
 
+### Fixed
+
+- **Clearer bot log:** the bot now prints a one-line summary after it syncs live status and after each verify check, so a quiet log never looks stuck.
+
 ### New
 
+- **Preview your Discord status:** the bot keeps your live status for the editor as soon as Discord is linked, so you see it before you save. Your page only shows it once you turn it on.
 - **#welcome:** the bot welcomes each person by name in #welcome when they verify, instead of one welcome message in #general.
 - **Help and bug forums:** #help and #bugs are forums now, so every question, bug or idea gets its own post with tags (Question, Solved, Bug, Feature request).
 - **Live status on your page:** the bot now shares your Discord status, activity, Spotify song and Discord avatar with your illegal.photos page, so you no longer need the Lanyard server.
