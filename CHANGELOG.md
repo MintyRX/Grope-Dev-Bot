@@ -9,6 +9,7 @@ What's new with the illegal.photos Discord bot, newest first.
 - **Discord badges on your page:** the bot now reads your Discord profile badges, so the Discord card on your illegal.photos page can show them next to your name.
 - **Request a feature:** new #request-a-feature channel with a button that opens a short form. Each request gets its own channel in a new staff-only Feature requests category. One request per person every 10 minutes.
 - **Giveaways:** staff can run giveaways with /giveaway. Press Enter on one to join (again to leave); the bot picks the winners when time runs out, pings them, and staff can reroll.
+- **Giveaway host:** giveaways show the host's name and profile picture at the top.
 
 ### Changed
 
