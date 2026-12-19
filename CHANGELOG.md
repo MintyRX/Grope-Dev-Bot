@@ -2,6 +2,12 @@
 
 What's new with the illegal.photos Discord bot, newest first.
 
+## 2026-12-19
+
+### Changed
+
+- **No more waitlist:** /waitlist is gone. Site admins still send one person an invite code by DM with /invite user. #site-feed shows signups and DM invites.
+
 ## 2026-12-18
 
 ### Fixed
