@@ -10,6 +10,7 @@ What's new with the illegal.photos Discord bot, newest first.
 - **Request a feature:** new #request-a-feature channel with a button that opens a short form. Each request gets its own channel in a new staff-only Feature requests category. One request per person every 10 minutes.
 - **Giveaways:** staff can run giveaways with /giveaway. Press Enter on one to join (again to leave); the bot picks the winners when time runs out, pings them, and staff can reroll.
 - **Giveaway host:** giveaways show the host's name and profile picture at the top.
+- **Giveaway end time:** giveaways can end at a date and time you pick, like 2026-12-25 6pm, in Eastern, Central, Mountain, Pacific or UTC time.
 
 ### Changed
 
