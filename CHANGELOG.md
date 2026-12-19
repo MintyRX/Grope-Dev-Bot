@@ -4,6 +4,10 @@ What's new with the illegal.photos Discord bot, newest first.
 
 ## 2026-12-19
 
+### New
+
+- **Request a feature:** new #request-a-feature channel with a button that opens a short form. Each request gets its own channel in a new staff-only Feature requests category. One request per person every 10 minutes.
+
 ### Changed
 
 - **No more waitlist:** /waitlist is gone. Site admins still send one person an invite code by DM with /invite user. #site-feed shows signups and DM invites.
