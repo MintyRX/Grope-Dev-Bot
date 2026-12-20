@@ -1,6 +1,12 @@
 # Changelog
 
-What's new with the illegal.photos Discord bot, newest first.
+What's new with the grope.dev Discord bot, newest first.
+
+## 2026-12-20
+
+### Changed
+
+- **New name:** the bot is now the grope.dev bot. Every message, button and link points to grope.dev.
 
 ## 2026-12-19
 
