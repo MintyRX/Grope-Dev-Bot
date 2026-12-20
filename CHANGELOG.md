@@ -6,6 +6,7 @@ What's new with the grope.dev Discord bot, newest first.
 
 ### Added
 
+- **Vanity invite:** the server invite is now discord.gg/gropes. People removed for not verifying get it to rejoin, and it can be posted in chat without the invite filter blocking it.
 - **#boosts channel:** a new channel in Community where the bot thanks everyone who boosts the server.
 
 ### Changed
