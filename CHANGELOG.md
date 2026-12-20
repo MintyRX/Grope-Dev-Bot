@@ -12,6 +12,7 @@ What's new with the grope.dev Discord bot, newest first.
 
 ### Changed
 
+- **Calmer messages:** bot messages are near-black now, and red is kept for warnings, moderation actions and errors. Buttons and titles lost their emoji, the ticket button says Close ticket, and error replies say what to do next.
 - **3D banner:** bot messages, old ones included, now show the new 3D grope.dev banner.
 - **Old posts get the new look:** changelog posts, giveaways and other messages the bot sent before the rename now show the grope.dev name, red colour, logo and banner.
 - **Red look:** bot messages now use the grope.dev red and the new red banner.
