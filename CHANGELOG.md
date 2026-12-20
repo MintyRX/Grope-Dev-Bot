@@ -6,6 +6,7 @@ What's new with the grope.dev Discord bot, newest first.
 
 ### Changed
 
+- **Red look:** bot messages now use the grope.dev red and the new red banner.
 - **New name:** the bot is now the grope.dev bot. Every message, button and link points to grope.dev.
 
 ## 2026-12-19
